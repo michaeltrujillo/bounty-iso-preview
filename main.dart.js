@@ -8359,7 +8359,7 @@ _.d=d
 _.e=null
 _.f=1},
 aX5(b0,b1,b2){var s=null,r="u_me",q="u_calamity",p="u_doc",o="u_annie",n="u_wyatt",m="u_belle",l="Made an offer:",k=-1728e8,j=-2592e8,i=-684e8,h=-648e8,g=-108e8,f=-1584e8,e=-6912e8,d=-5184e8,c=A.b([],t.BI),b=t.N,a=t.q5,a0=A.r(b,a),a1=A.b([],t.wX),a2=t.Ud,a3=A.b([],a2),a4=A.b([],t.Zp),a5=t.cI,a6=A.b([],a5),a7=t.mG,a8=A.b([],a7),a9=new A.dG(Date.now(),0,!1)
-a0.N(0,A.ay(["u_me",new A.hz(r,"dusty_trujillo","Michael T.","Collector of old coins and older stories. Always ISO a good deal.","Phoenix, AZ",s,7,4.8,7,25,!0,B.Ms,a9.ce(-19008e9)),"u_calamity",new A.hz(q,"calamity_jane","Calamity Jane","Vintage trading cards and Western memorabilia.","Tucson, AZ",s,31,4.9,28,40,!0,B.Mv,a9.ce(-46656e9)),"u_doc",new A.hz(p,"doc_holliday","Doc H.","Vinyl, cameras, and the occasional deck of cards.","Flagstaff, AZ",s,12,4.6,11,180,!1,B.Mu,a9.ce(-2592e10)),"u_annie",new A.hz(o,"annie_o","Annie O.","Sharpshooter of garage-sale bargains.","Mesa, AZ",s,4,4.7,4,90,!1,B.Mr,a9.ce(-7776e9)),"u_wyatt",new A.hz(n,"wyatt_e","Wyatt E.","Lawman by day, lighter collector by night.","Scottsdale, AZ",s,18,4.5,15,20,!0,B.Mt,a9.ce(-3456e10)),"u_belle",new A.hz(m,"belle_starr","Belle S.","Prospector and jewelry maker. New to the board.","Sedona, AZ",s,2,5,2,600,!1,B.Mw,a9.ce(-10368e8))],b,a))
+a0.N(0,A.ay(["u_me",new A.hz(r,"dusty_trujillo","Michael T.","Collector of old coins and older stories. Always ISO a good deal.","Phoenix, AZ",s,7,4.8,7,25,!0,B.Ms,a9.ce(-19008e9)),"u_calamity",new A.hz(q,"calamity_jane","Calamity Jane","Vintage trading cards and Western memorabilia.","Tucson, AZ",s,31,4.9,28,40,!0,B.Mv,a9.ce(-46656e9)),"u_doc",new A.hz(p,"doc_holliday","Doc H.","Vinyl, cameras, and the occasional deck of cards.","Flagstaff, AZ",s,12,4.6,11,180,!1,B.Mu,a9.ce(-2592e10)),"u_annie",new A.hz(o,"annie_o","Annie O.","Sharpshooter of garage-sale bargains.","Mesa, AZ",s,4,4.7,4,90,!1,B.Mr,a9.ce(-7776e9)),"u_wyatt",new A.hz(n,"wyatt_e","Wyatt E.","Lawman by day, lighter collector by night.","Scottsdale, AZ",s,18,4.5,15,20,!0,B.Mt,a9.ce(-3456e10)),"u_belle",new A.hz(m,"belle_starr","Belle S.","Prospector and jewelry maker. New to Bounties.","Sedona, AZ",s,2,5,2,600,!1,B.Mw,a9.ce(-10368e8))],b,a))
 B.c.N(a1,B.Rf)
 B.c.N(a3,A.b([new A.dx("p_1",q,"ISO: Original Colt Frontier Poster","Looking for an original or high-quality reproduction poster from the 1880s. Will trade cards or cash.",B.bV,12e3,B.QX,B.RU,B.Rj,a9.ce(-18e9),B.b8,B.js),new A.dx("p_2",p,"ISO: Retro handheld game console","Want a working handheld from the 90s. Happy to swap a lot of jazz records.",B.d7,7000,B.Rk,B.tX,B.tH,a9.ce(-936e8),B.b8,B.js),new A.dx("p_3",o,"ISO: Stag-handle pocket knife","Collector hunting for a Case or Buck stag-handle knife.",B.dA,9000,B.Q4,B.tY,B.tJ,a9.ce(k),B.b8,B.P1),new A.dx("p_4",r,"ISO: Sheriff badge replica (tin star)","Display piece for my wall. Condition not critical.",B.eb,3000,B.S9,B.RQ,B.tQ,a9.ce(j),B.b8,B.js),new A.dx("p_5",n,"ISO: Vintage Zippo lighter","Pre-1980 Zippo, any design. Cash only, and the price is firm.",B.bV,6000,B.tN,B.au,B.QH,a9.ce(-324e8),B.b8,B.OZ),new A.dx("p_6",m,"ISO: Gold prospecting pan and gear","Starter kit or better. Trades only, I would rather swap jewelry than spend cash.",B.dA,s,B.R5,B.RR,B.Q9,a9.ce(-3456e8),B.b8,B.P0),new A.dx("p_7",q,"ISO: Pre-war Winchester cartridge tin","Display tin, any condition. Cash offers from $50 up.",B.bV,8000,B.tN,B.au,B.Rg,a9.ce(-1152e8),B.b8,B.P_),new A.dx("p_8",n,"ISO: Polaroid film pack (SX-70)","Fresh or recently expired is fine.",B.d7,2500,B.S5,B.RW,B.S2,a9.ce(-36e8),B.b8,B.js)],a2))
 a4.push(new A.iA("p_2",r,"I have a retro handheld with two games. Interested in the LP lot?","i_3",a9.ce(-72e9)))
@@ -48504,13 +48504,13 @@ return A.y(o.wj(p.w,p.x,l,m,A.pt(p.r.a.a)),$async$AU)
 case 3:n.dP()
 case 1:return A.A(q,r)}})
 return A.B($async$AU,r)},
-F(a){var s,r,q,p,o=this,n=null,m=A.h8(n,n,n,!0,!0,n,n,1,n,n,n,!1,n,!1,n,n,n,n,!0,n,n,n,n,n,B.a5r,n,n,n,1,n,!0),l=A.t6(o.e,B.Oy,B.a86,n,1,n,new A.aph()),k=o.w,j=A.b([],t.ma)
+F(a){var s,r,q,p,o=this,n=null,m=A.h8(n,n,n,!0,!0,n,n,1,n,n,n,!1,n,!1,n,n,n,n,!0,n,n,n,n,n,B.a5q,n,n,n,1,n,!0),l=A.t6(o.e,B.Oy,B.a86,n,1,n,new A.aph()),k=o.w,j=A.b([],t.ma)
 for(s=t.dr,r=0;r<8;++r){q=B.nw[r]
 j.push(new A.fr(q,A.aa(q.c,n,n,n,n,n,n,n,n),B.cR,n,s))}k=A.a7f(B.On,k,!0,j,n,new A.api(o),t.et)
 j=o.x
 s=A.b([],t.TM)
 for(p=t.ej,r=0;r<4;++r){q=B.Qn[r]
-s.push(new A.fr(q,A.aa(q.c,n,n,n,n,n,n,n,n),B.cR,n,p))}return A.fS(m,A.aKR(n,A.kC(A.b([l,B.aW,k,B.aW,A.a7f(B.Oj,j,!0,s,n,new A.apj(o),t.Ue),B.aW,A.t6(o.r,B.Om,n,B.kD,1,n,new A.apk()),B.aW,A.t6(o.f,B.Ou,n,n,3,n,n),B.c0,B.a5H,B.hW,A.Nl(B.a5e,B.a8B,o.gaow(),n)],t.p),n,B.d4,n,B.ak,!1),o.d),n,n)}}
+s.push(new A.fr(q,A.aa(q.c,n,n,n,n,n,n,n,n),B.cR,n,p))}return A.fS(m,A.aKR(n,A.kC(A.b([l,B.aW,k,B.aW,A.a7f(B.Oj,j,!0,s,n,new A.apj(o),t.Ue),B.aW,A.t6(o.r,B.Om,n,B.kD,1,n,new A.apk()),B.aW,A.t6(o.f,B.Ou,n,n,3,n,n),B.c0,B.a5H,B.hW,A.Nl(B.a5d,B.a8B,o.gaow(),n)],t.p),n,B.d4,n,B.ak,!1),o.d),n,n)}}
 A.aph.prototype={
 $1(a){return a==null||B.d.bT(a).length===0?"Name your item":null},
 $S:62}
@@ -48536,7 +48536,7 @@ return A.pt(a)==null?"Enter a valid amount":null},
 $S:62}
 A.aEx.prototype={
 $1(a){var s=null
-return new A.ue(B.a5Q,A.aa("You can browse as a guest. To "+this.a+", sign in or create an account.",s,s,s,s,s,s,s,s),A.b([A.mt(B.a5i,B.a7E,new A.aEv(a),s),A.qg(B.kJ,B.a7F,new A.aEw(a))],t.p),B.a7D)},
+return new A.ue(B.a5Q,A.aa("You can browse as a guest. To "+this.a+", sign in or create an account.",s,s,s,s,s,s,s,s),A.b([A.mt(B.a5h,B.a7E,new A.aEv(a),s),A.qg(B.kJ,B.a7F,new A.aEw(a))],t.p),B.a7D)},
 $S:357}
 A.aEv.prototype={
 $0(){return A.ch(this.a,!1).qm(!1)},
@@ -48620,7 +48620,7 @@ return A.y(A.KT(o,p.a.c,null),$async$vI)
 case 4:case 1:return A.A(q,r)}})
 return A.B($async$vI,r)},
 F(a){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=a.Y(t.T).f,e=f.t8(h.a.c)
-if(e==null)return A.fS(A.h8(g,g,g,!0,!0,g,g,1,g,g,g,!1,g,!1,g,g,g,g,!0,g,g,g,g,g,g,g,g,g,1,g,!0),B.M1,g,g)
+if(e==null)return A.fS(A.h8(g,g,g,!0,!0,g,g,1,g,g,g,!1,g,!1,g,g,g,g,!0,g,g,g,g,g,g,g,g,g,1,g,!0),B.M3,g,g)
 s=f.w.h(0,e.mU(f.gbG()))
 r=f.qn(e.d)
 q=e.gK5()
@@ -48689,13 +48689,13 @@ for(s=d.length,r=0;r<d.length;d.length===s||(0,A.w)(d),++r){q=d[r]
 J.dY(b.bB(q.d,new A.a5W()),q)}if(!(f.b.giO()!=null&&f.gbG().length!==0))return A.fS(A.h8(g,g,g,!0,!0,g,g,1,g,g,g,!1,g,!1,g,g,g,g,!0,g,g,g,g,g,B.EV,g,g,g,1,g,!0),A.ev(new A.aL(B.j5,A.c6(A.b([B.M6,A.qg(B.kJ,B.a8A,new A.a5X(a))],t.p),B.G,B.dD,B.M),g),g,g),g,g)
 s=A.h8(g,g,g,!0,!0,g,g,1,g,g,g,!1,g,!1,g,g,g,g,!0,g,g,g,g,g,B.EV,g,g,g,1,g,!0)
 p=J.bp(e)
-if(p.gad(e))p=B.M0
+if(p.gad(e))p=B.M2
 else{o=t.p
 n=A.b([],o)
 for(m=t.O,r=0;r<6;++r){l=B.RK[r]
 k=l.c+" ("
 n.push(new A.aL(B.cl,A.uA(new A.a6("tab_"+l.b,m),A.aa(l===B.nq?k+p.gK(e)+")":k+f.axV(l)+")",g,g,g,g,g,g,g,g),new A.a5Y(f,l),f.cy===l,!1),g))}p=A.dB(A.kC(n,B.a83,B.rq,g,B.aY,!1),52,g)
-if(d.length===0)n=B.LZ
+if(d.length===0)n=B.M_
 else{n=A.b([],o)
 for(m=new A.fb(b,b.$ti.i("fb<1,2>")).gab(0);m.A();){k=m.d
 k.toString
@@ -48808,13 +48808,13 @@ case 3:m.dP()
 l.Pv(B.a_J)
 case 1:return A.A(q,r)}})
 return A.B($async$zL,r)},
-F(a0){var s,r,q,p,o,n,m,l,k=this,j=null,i=a0.Y(t.T).f,h=A.K(a0),g=i.Ns(k.y),f=A.h8(j,j,j,!0,!0,j,j,1,j,j,j,!1,j,!1,j,j,j,j,!0,j,j,j,j,j,B.a5v,j,j,j,1,j,!0),e=h.ok.Q,d=A.aa("Fields marked * are required.",j,j,j,j,j,e,j,j),c=A.aa("Start with pictures of what you are after. Up to 12. Stand-in photos for now: real camera upload comes with the backend.",j,j,j,j,j,e,j,j),b=t.p,a=A.b([],b)
+F(a0){var s,r,q,p,o,n,m,l,k=this,j=null,i=a0.Y(t.T).f,h=A.K(a0),g=i.Ns(k.y),f=A.h8(j,j,j,!0,!0,j,j,1,j,j,j,!1,j,!1,j,j,j,j,!0,j,j,j,j,j,B.a5o,j,j,j,1,j,!0),e=h.ok.Q,d=A.aa("Fields marked * are required.",j,j,j,j,j,e,j,j),c=A.aa("Start with pictures of what you are after. Up to 12. Stand-in photos for now: real camera upload comes with the backend.",j,j,j,j,j,e,j,j),b=t.p,a=A.b([],b)
 for(s=k.Q,r=0;q=s.length,r<q;r=p){p=r+1
 a.push(new A.Y2(p,new A.arQ(k,r),j))}if(q<12)a.push(A.aGo(B.No,B.a7B,A.aa(q===0?"Add photo":"Add another",j,j,j,j,j,j,j,j),k.gabV()))
 a=A.fF(B.b2,a,B.bw,B.a8t,8,8)
 q=s.length
 o=A.aa(""+q+" of 12 photos",B.a8o,j,j,j,j,e,j,j)
-d=A.b([d,B.Y8,new A.aL(B.e5,c,j),B.c0,a,B.c0,o,B.c0,A.a98(B.Nx,B.a7T,B.a5k,q===0?j:k.gal1(),j)],b)
+d=A.b([d,B.Y8,new A.aL(B.e5,c,j),B.c0,a,B.c0,o,B.c0,A.a98(B.Nx,B.a7T,B.a5j,q===0?j:k.gal1(),j)],b)
 if(s.length===0)d.push(new A.aL(B.mv,A.aa("Add a photo to try the draft helper.",j,j,j,j,j,e,j,j),j))
 c=k.ch
 if(c!=null)d.push(new A.Vv(c,i.Ns(c.c),k.CW,new A.arR(k),new A.arS(k,i),new A.arU(k),j))
@@ -48844,7 +48844,7 @@ e=A.b([],b)
 for(c=t.O,n=0;n<3;++n){l=B.S7[n]
 e.push(A.uA(new A.a6("mode_"+l.b,c),A.aa(l.c,j,j,j,j,j,j,j,j),new A.as_(k,l),k.at===l,j))}d.push(A.fF(B.b2,e,B.bw,j,0,8))
 if(k.at!==B.cN)B.c.N(d,A.b([B.aW,A.t6(k.w,B.Oz,B.a8g,B.kD,1,j,new A.as0())],b))
-d.push(A.amP(B.a3,B.a82,new A.arT(k),B.a5F,B.a5L,k.ax))
+d.push(A.amP(B.a3,B.a82,new A.arT(k),B.a5E,B.a5L,k.ax))
 d.push(B.hW)
 d.push(A.aFF(B.NK,B.a8u,B.a5S,k.ay?j:k.gae7()))
 return A.fS(f,A.aKR(B.pG,A.kC(d,j,B.d4,j,B.ak,!1),k.d),j,j)}}
@@ -48968,7 +48968,7 @@ return A.dB(A.fV(B.bJ,A.b([A.aGu(0,A.de(s,A.c6(A.b([B.Nq,A.aa("Photo "+q,s,s,s,s
 A.YK.prototype={
 F(a){var s,r,q,p,o=this,n=null,m=o.c,l=m.d
 if(l===0)s="a typical price for this category"
-else{r=l===1?"listing":"listings"
+else{r=l===1?"bounty":"bounties"
 s="based on "+l+" similar "+r}l=$.mW()
 r=m.a
 q=m.c
@@ -48992,7 +48992,7 @@ l=p.$3("details","Details",l.b)
 s=r.d
 s=p.$3("price","Max cash",A.eq(s.b)+" (range "+A.eq(s.a)+" to "+A.eq(s.c)+")")
 p=A.mt(B.a5O,q,r.w,q)
-return A.aFi(new A.aL(B.my,A.c6(A.b([n,B.cM,m,k,j,l,s,A.fF(B.pb,A.b([p,A.qg(B.a5C,B.a7C,r.e.a===0?q:r.r)],o),B.bw,q,0,8)],o),B.ap,B.B,B.M),q),B.a7U,B.Lb)}}
+return A.aFi(new A.aL(B.my,A.c6(A.b([n,B.cM,m,k,j,l,s,A.fF(B.pb,A.b([p,A.qg(B.a5B,B.a7C,r.e.a===0?q:r.r)],o),B.bw,q,0,8)],o),B.ap,B.B,B.M),q),B.a7U,B.Lb)}}
 A.at_.prototype={
 $3(a,b,c){var s=null,r=A.aa(b,s,s,s,s,s,B.ey,s,s),q=A.aa(c,s,s,s,s,s,s,s,s),p=this.a
 return new A.zL(p.e.m(0,a),new A.at0(p,a),r,q,B.tC,B.a3,new A.a6("draftPick_"+a,t.O))},
@@ -49078,9 +49078,9 @@ case 2:return A.z(o.at(-1),r)}})
 return A.B($async$vf,r)},
 F(a){var s,r=this,q=null,p=a.Y(t.T).f,o=p.w.h(0,p.gbG()),n=A.h8(q,q,q,!0,!0,q,q,1,q,q,q,!1,q,!1,q,q,q,q,!0,q,q,q,q,q,B.a5V,q,q,q,1,q,!0),m=t.p,l=A.b([],m)
 if(o!=null){s=A.b([A.ev(new A.w7(o,48,!1,q),q,q),B.aW],m)
-if(o.f==null)s.push(A.mt(B.a59,B.a8U,r.x?q:new A.ats(p),q))
-else s.push(A.mt(B.a5q,B.a8y,r.x?q:new A.att(r,p),q))
-s.push(B.a5l)
+if(o.f==null)s.push(A.mt(B.a58,B.a8U,r.x?q:new A.ats(p),q))
+else s.push(A.mt(B.a5p,B.a8y,r.x?q:new A.att(r,p),q))
+s.push(B.a5k)
 s.push(B.dI)
 B.c.N(l,s)}l.push(A.fC(q,B.au,!1,q,!0,B.D,q,A.h4(),r.e,q,q,q,q,q,2,B.tn,B.Z,!0,q,q,!0,q,!1,q,B.aX,q,q,q,B.a7X,q,q,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,B.bi,q,q,q,q,q,q,q,q,q,q,q,q,!0,B.a4,q,B.bl,q,q,q,q))
 l.push(B.aW)
@@ -49092,7 +49092,7 @@ l.push(A.fC(q,B.au,!1,q,!0,B.D,q,A.h4(),r.f,q,q,q,q,q,2,B.Ox,B.Z,!0,q,q,!0,q,!1,
 s=r.y
 if(s!=null)B.c.N(l,A.b([B.dI,A.aa(s,B.a8_,q,q,q,q,B.EM,q,q)],m))
 l.push(B.hW)
-l.push(A.Nl(B.a54,B.a8C,r.x?q:r.gaeV(),q))
+l.push(A.Nl(B.a53,B.a8C,r.x?q:r.gaeV(),q))
 return A.fS(n,A.kC(l,q,B.d4,q,B.ak,!1),q,q)}}
 A.atm.prototype={
 $0(){return this.a.y=this.b},
@@ -49125,10 +49125,10 @@ A.aEG.prototype={
 $1(a){return B.Mh},
 $S:392}
 A.vf.prototype={
-F(a){var s,r,q,p,o,n,m,l,k,j,i,h=null,g=a.Y(t.T).f,f=t.p,e=A.cI(A.b([A.fM(A.aa("Filters & sort",h,h,h,h,h,A.K(a).ok.r,h,h)),A.mt(B.a5D,B.a8z,g.gaBN(),h)],f),B.G,B.B,B.M,0),d=A.b([],f)
+F(a){var s,r,q,p,o,n,m,l,k,j,i,h=null,g=a.Y(t.T).f,f=t.p,e=A.cI(A.b([A.fM(A.aa("Filters & sort",h,h,h,h,h,A.K(a).ok.r,h,h)),A.mt(B.a5C,B.a8z,g.gaBN(),h)],f),B.G,B.B,B.M,0),d=A.b([],f)
 for(s=t.O,r=0;r<3;++r){q=B.S4[r]
 d.push(A.uA(new A.a6("sort_"+q.b,s),A.aa(q.c,h,h,h,h,h,h,h,h),new A.a9a(g,q),g.ch===q,h))}d=A.fF(B.b2,d,B.bw,h,0,8)
-p=A.amP(B.a3,B.a87,g.ga5N(),B.a5f,B.a5a,g.CW)
+p=A.amP(B.a3,B.a87,g.ga5N(),B.a5e,B.a59,g.CW)
 o=A.b([],f)
 for(r=0;r<6;++r){n=B.Qw[r]
 m=""+B.i.aI(n)
@@ -49142,8 +49142,8 @@ f=A.b([],f)
 for(r=0;r<8;++r){i=B.nw[r]
 f.push(A.uA(h,A.aa(i.c,h,h,h,h,h,h,h,h),new A.a9c(g,i),g.at===i,h))}e.push(A.fF(B.b2,f,B.bw,h,0,8))
 e.push(B.c0)
-e.push(A.amP(B.a3,h,g.gaCg(),h,B.a5u,g.ax))
-e.push(A.amP(B.a3,B.a8Q,g.gaCi(),B.a5P,B.a52,g.ay))
+e.push(A.amP(B.a3,h,g.gaCg(),h,B.a5t,g.ax))
+e.push(A.amP(B.a3,B.a8Q,g.gaCi(),B.a5P,B.a51,g.ay))
 e.push(B.c0)
 e.push(A.dB(A.qg(A.aa("Show "+g.ga0D().length+" bounties",h,h,h,h,h,h,h,h),B.a81,new A.a9d(a)),h,1/0))
 return A.aGG(A.c6(e,B.ap,B.B,B.aF),B.Lt)}}
@@ -49196,7 +49196,7 @@ s=o.gazt()
 r=this.d
 q=A.aL6(B.bJ,B.QZ,r)
 r=r<2?r:r+1
-return A.fS(p,q,new A.eK(new A.bC(p,p,p,B.id,B.tL,new A.hn(B.cS,B.dl,B.cs,B.QB,p,p),B.X),B.bD,new A.Pt(r,A.b([B.US,new A.nY(A.aJv(B.Nr,s>0,A.aa(""+s,p,p,p,p,p,p,p,p)),"Saloon",p,p),B.UU,B.UV,B.UT],t.p),this.gamc(),B.t,B.zc,p),p),p)}}
+return A.fS(p,q,new A.eK(new A.bC(p,p,p,B.id,B.tL,new A.hn(B.cS,B.dl,B.cs,B.QB,p,p),B.X),B.bD,new A.Pt(r,A.b([B.UV,new A.nY(A.aJv(B.Nr,s>0,A.aa(""+s,p,p,p,p,p,p,p,p)),"Saloon",p,p),B.US,B.UU,B.UT],t.p),this.gamc(),B.t,B.zc,p),p),p)}}
 A.auX.prototype={
 $1(a){return B.r3},
 $S:236}
@@ -49267,7 +49267,7 @@ k=r.giO()
 k=k==null?j:k.a
 i.push(A.nP(!1,j,j,j,!0,j,j,j,!0,j,new A.a6("offerOn_"+m.a,p),B.NF,j,j,j,j,new A.avJ(a,m),!1,j,j,j,j,A.aa(m.Mq(k==null?o.c:k).c,j,j,j,j,j,j,j,j),j,l,j,B.jo,j))}return i},
 F(a5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1=this,a2=null,a3=a5.Y(t.T).f,a4=J.k9(a3.z,new A.avN(a1))
-if(!a4.gab(0).A())return A.fS(A.h8(a2,a2,a2,!0,!0,a2,a2,1,a2,a2,a2,!1,a2,!1,a2,a2,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2,a2,1,a2,!0),B.LY,a2,a2)
+if(!a4.gab(0).A())return A.fS(A.h8(a2,a2,a2,!0,!0,a2,a2,1,a2,a2,a2,!1,a2,!1,a2,a2,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2,a2,1,a2,!0),B.LZ,a2,a2)
 s=a4.gaa(0)
 r=s.b
 q=a3.w.h(0,r)
@@ -49308,7 +49308,7 @@ if(c)B.c.N(a,A.b([B.cM,new A.oF(q,!0,!1,a2)],f))
 d=A.c6(a,B.ap,B.B,B.M)
 r=A.b([i,r,A.nP(!1,a2,a2,a2,!0,a2,a2,a2,!0,!0,a2,g,a2,a2,a2,a2,h?a2:new A.avP(a5,q),!1,a2,a2,a2,a2,d,a2,e,a2,B.jo,a2)],f)
 i=s.Q
-if(!i.gDu())r.push(new A.aL(B.Lw,A.c6(A.b([B.a5b,B.cM,new A.t4(i,a2)],f),B.ap,B.B,B.M),a2))
+if(!i.gDu())r.push(new A.aL(B.Lw,A.c6(A.b([B.a5a,B.cM,new A.t4(i,a2)],f),B.ap,B.B,B.M),a2))
 i=s.d
 if(i.length!==0)r.push(new A.aL(B.e5,A.aa(i,a2,a2,a2,a2,a2,a2,a2,a2),a2))
 i=s.r
@@ -49316,7 +49316,7 @@ if(i.length!==0||l.length!==0){h=A.b([],f)
 for(g=i.length,a0=0;a0<i.length;i.length===g||(0,A.w)(i),++a0)h.push(A.aJL(a2,new A.nb(i[a0],a2)))
 i=A.b([B.Yb,new A.aL(B.rp,A.fF(B.b2,h,B.bw,a2,0,8),a2)],f)
 for(h=l.length,a0=0;a0<l.length;l.length===h||(0,A.w)(l),++a0)i.push(new A.BB(l[a0],a2,a2))
-B.c.N(r,i)}if(p)r.push(new A.aL(B.d4,A.dB(k?A.aFF(B.te,a2,B.a5m,new A.avQ(a3,s)):A.aFF(B.ND,a2,B.a5B,new A.avR(a3,s)),a2,1/0),a2))
+B.c.N(r,i)}if(p)r.push(new A.aL(B.d4,A.dB(k?A.aFF(B.te,a2,B.a5l,new A.avQ(a3,s)):A.aFF(B.ND,a2,B.a5A,new A.avR(a3,s)),a2,1/0),a2))
 if(p)B.c.N(r,a1.alK(a5,a3,s))
 r.push(B.Ya)
 r.push(A.aFS(new A.avS(),a1.f,t.Hn))
@@ -49414,11 +49414,11 @@ break}p.V(new A.arx(p))
 m.ef(A.fv(new A.ary(l),null,t.H))
 case 1:return A.A(q,r)}})
 return A.B($async$rB,r)},
-F(a){var s,r,q=this,p=null,o=A.a98(B.Nw,B.a8e,B.a5w,q.a.d,A.aKE(p,p,B.a_r,p,p,p,B.EO)),n=$.ik()
+F(a){var s,r,q=this,p=null,o=A.a98(B.Nw,B.a8e,B.a5u,q.a.d,A.aKE(p,p,B.a_r,p,p,p,B.EO)),n=$.ik()
 n=A.fM(A.fC(p,B.au,!1,p,!0,B.D,p,A.h4(),q.d,p,p,p,p,p,2,A.OG(p,new A.dq(4,n,B.u),p,p,p,p,p,p,!0,new A.dq(4,n,B.u),p,p,p,p,p,p,p,p,p,p,p,new A.dq(4,n,B.ig),p,p,p,p,p,p,p,p,p,"Message the poster",p,p,p,p,p,!0,p,p,p,p,!0,!0,!1,p,p,p,p,p,p,p,p,p,p,p,p,p,p,p),B.Z,!0,p,p,!0,p,!1,p,B.aX,p,p,p,B.a7O,p,p,p,p,p,1,p,p,!1,"\u2022",p,p,p,new A.arz(q),p,!1,p,p,!1,p,!0,p,B.bi,p,p,p,p,p,p,p,p,p,p,p,p,!0,B.a4,p,B.bl,p,B.EJ,p,p))
 s=A.aKu(p,p,B.ck,p,p,p,p,p,p,B.cW,p,p,p,p,p,p,p,p,p,p)
 r=t.p
-return new A.eK(B.pU,B.bD,A.oo(!0,new A.aL(B.Lr,A.c6(A.b([o,B.c0,A.cI(A.b([n,B.ky,A.Nl(B.a53,B.a7P,q.e?p:q.gap1(),s)],r),B.G,B.B,B.M,0)],r),B.dw,B.B,B.aF),p),!1,B.a3,!1),p)}}
+return new A.eK(B.pU,B.bD,A.oo(!0,new A.aL(B.Lr,A.c6(A.b([o,B.c0,A.cI(A.b([n,B.ky,A.Nl(B.a52,B.a7P,q.e?p:q.gap1(),s)],r),B.G,B.B,B.M,0)],r),B.dw,B.B,B.aF),p),!1,B.a3,!1),p)}}
 A.arw.prototype={
 $0(){return this.a.e=!0},
 $S:0}
@@ -49542,7 +49542,7 @@ i.push(B.c0)
 if(r.y)l=q
 else l=m?new A.aws(r,p):q
 i.push(A.aGo(B.NJ,B.a8H,A.aa(m?"Sign in with Google":"Sign in with Google (not configured)",q,q,q,q,q,q,q,q),l))
-if(o instanceof A.Pm)B.c.N(i,A.b([B.hW,B.a5h],j))
+if(o instanceof A.Pm)B.c.N(i,A.b([B.hW,B.a5g],j))
 return A.fS(k,A.kC(i,q,B.j5,q,B.ak,!1),q,q)}}
 A.awl.prototype={
 $0(){var s=this.a
@@ -49672,7 +49672,7 @@ f=A.aa(g.c,c,c,c,c,c,c,c,c)
 e=!m||a2.Zl(g)?new A.awA(d,g):c
 j.push(A.uA(new A.a6("kind_"+g.b,i),f,e,a8===g,c))}l.push(A.fF(B.b2,j,B.bw,c,4,8))
 if(r){m=A.b([B.aW,B.a5N],k)
-if(J.pz(a.x))m.push(B.a5y)
+if(J.pz(a.x))m.push(B.a5w)
 j=A.b([],k)
 for(i=J.b3(a.x),f=d.f;i.A();){e=i.gL()
 j.push(A.aKF(c,new A.nb(e.c,c),new A.awB(d,e),f.m(0,e.a)))}m.push(A.fF(B.b2,j,B.bw,c,0,8))
@@ -49739,7 +49739,7 @@ $0(){return this.a.w7(this.b)},
 $S:0}
 A.Pp.prototype={
 F(a){var s,r,q,p,o,n,m,l,k=null,j=a.Y(t.T).f
-if(!(j.b.giO()!=null&&j.gbG().length!==0))return A.fS(A.h8(k,k,k,!0,!0,k,k,1,k,k,k,!1,k,!1,k,k,k,k,!0,k,k,k,k,k,B.EW,k,k,k,1,k,!0),A.ev(new A.aL(B.j5,A.c6(A.b([B.M5,A.qg(B.kJ,B.a8h,new A.afT(a))],t.p),B.G,B.dD,B.M),k),k,k),k,k)
+if(!(j.b.giO()!=null&&j.gbG().length!==0))return A.fS(A.h8(k,k,k,!0,!0,k,k,1,k,k,k,!1,k,!1,k,k,k,k,!0,k,k,k,k,k,B.EW,k,k,k,1,k,!0),A.ev(new A.aL(B.j5,A.c6(A.b([B.LY,A.qg(B.kJ,B.a8h,new A.afT(a))],t.p),B.G,B.dD,B.M),k),k,k),k,k)
 s=J.k9(j.z,new A.afU(j))
 r=A.W(s,s.$ti.i("E.E"))
 s=A.Z(r).i("ap<1>")
@@ -49748,7 +49748,7 @@ p=A.W(new A.ap(r,new A.afV(),s),q)
 o=A.W(new A.ap(r,new A.afW(),s),q)
 s=A.h8(k,k,k,!0,!0,k,k,1,k,k,k,!1,k,!1,k,k,k,k,!0,k,k,k,k,k,B.EW,k,k,k,1,k,!0)
 q=t.p
-if(r.length===0)q=A.c6(A.b([B.M2,A.a98(B.NT,k,B.a5p,new A.afX(a),k)],q),B.G,B.dD,B.M)
+if(r.length===0)q=A.c6(A.b([B.M0,A.a98(B.NT,k,B.a5G,new A.afX(a),k)],q),B.G,B.dD,B.M)
 else{n=A.b([new A.fe("Open ("+p.length+")",k)],q)
 if(p.length===0)n.push(B.zq)
 for(m=p.length,l=0;l<p.length;p.length===m||(0,A.w)(p),++l)n.push(new A.HB(p[l],k))
@@ -49808,7 +49808,7 @@ A.oa.prototype={
 F(a){var s,r,q,p,o,n=null,m=a.Y(t.T).f,l=this.c,k=l==null
 if(k||l===m.gbG())s=!(m.b.giO()!=null&&m.gbG().length!==0)
 else s=!1
-if(s)return A.fS(A.h8(n,n,n,!0,!0,n,n,1,n,n,n,!1,n,!1,n,n,n,n,!0,n,n,n,n,n,B.a5A,n,n,n,1,n,!0),A.ev(new A.aL(B.j5,A.c6(A.b([B.M4,A.qg(B.kJ,B.a7J,new A.ahM(a))],t.p),B.G,B.dD,B.M),n),n,n),n,n)
+if(s)return A.fS(A.h8(n,n,n,!0,!0,n,n,1,n,n,n,!1,n,!1,n,n,n,n,!0,n,n,n,n,n,B.a5z,n,n,n,1,n,!0),A.ev(new A.aL(B.j5,A.c6(A.b([B.M5,A.qg(B.kJ,B.a7J,new A.ahM(a))],t.p),B.G,B.dD,B.M),n),n,n),n,n)
 if(k)l=m.gbG()
 r=m.b.giO()!=null&&m.gbG().length!==0&&l===m.gbG()
 q=m.w.h(0,l)
@@ -49818,8 +49818,8 @@ p=A.b([],s)
 if(r)p.push(A.lJ(n,n,B.NQ,n,B.a7Z,new A.ahN(a),n,n,"Edit profile"))
 if(r)p.push(A.lJ(n,n,B.Ny,n,B.a8I,new A.ahO(m),n,n,"Sign out"))
 k=A.h8(p,n,n,!0,!0,n,n,1,n,n,n,!1,n,!1,n,n,n,n,!0,n,n,n,n,n,k,n,n,n,1,n,!0)
-p=r?new A.vg(B.NO,new A.ahP(a),B.a5g,B.a7A):n
-if(q==null)s=B.M3
+p=r?new A.vg(B.NO,new A.ahP(a),B.a5f,B.a7A):n
+if(q==null)s=B.M4
 else{o=A.b([new A.Wo(q,n),B.Yd],s)
 if(r)o.push(new A.tI(m.x,!0,n))
 else o.push(A.aFS(new A.ahQ(),m.a.q8(l),t.vj))
@@ -50696,12 +50696,12 @@ if(q>0&&a2.length!==0&&a1)g.push(new A.aL(B.Ld,A.aa("About "+A.eq(q)+" in all",d
 a=!a0
 if(a&&!j)B.c.N(g,A.b([B.oJ,new A.oF(r,!0,!1,d)],h))
 if(s&&a){a=A.b([B.cM],h)
-if(m)a.push(B.a5d)
+if(m)a.push(B.a5c)
 a1=A.b([A.mt(B.a5R,B.a7R,new A.agu(e,a3),d)],h)
-if(o)a1.push(new A.CE(!1,new A.agv(e,a3),d,d,d,d,d,d,!1,d,d,!0,d,B.a55,B.a7Q))
-a1.push(A.Nl(B.a51,B.a7z,new A.agw(e,a3),d))
+if(o)a1.push(new A.CE(!1,new A.agv(e,a3),d,d,d,d,d,d,!1,d,d,!0,d,B.a54,B.a7Q))
+a1.push(A.Nl(B.a50,B.a7z,new A.agw(e,a3),d))
 a.push(A.fF(B.pb,a1,B.pc,d,0,4))
-B.c.N(g,a)}if(s&&a0)g.push(new A.dv(B.lm,d,d,A.mt(B.a5j,B.a8V,new A.agx(e,a3),d),d))
+B.c.N(g,a)}if(s&&a0)g.push(new A.dv(B.lm,d,d,A.mt(B.a5i,B.a8V,new A.agx(e,a3),d),d))
 return A.de(d,A.c6(g,B.ap,B.B,B.M),B.z,d,d,new A.bC(B.aL,d,new A.dM(l,l,l,l),p,B.hd,d,B.X),d,d,new A.a6("offerCard_"+b.a,t.O),B.mw,B.mz,d,d,d)}}
 A.agu.prototype={
 $0(){return this.a.rv(this.b,B.hu)},
@@ -50785,27 +50785,27 @@ o=t.p
 k=A.b([A.nD(!1,d,!0,new A.aL(B.rr,A.cI(A.b([l,B.ky,k,A.fP(e.gHn()?B.MO:B.MP,d,d,d)],o),B.G,B.B,B.M,0),d),d,!0,d,d,d,d,d,d,d,d,d,d,new A.aC_(e),d,d,d,d,d,d,d)],o)
 if(e.gHn()){l=A.bm(a4,B.dk,t.w).w
 j=A.b([],o)
-if(p){p=A.b([B.a5x,B.cM],o)
+if(p){p=A.b([B.a5v,B.cM],o)
 i=a0.d
 if(i!=null)p.push(A.aa("Meetup: "+i,B.a8f,d,d,d,d,d,d,d))
 h=A.b([],o)
 for(g=0;g<5;++g){f=B.QR[g]
 h.push(A.uA(d,new A.nb(f,d),new A.aC0(c,a,a0,f),i===f,d))}p.push(A.fF(B.b2,h,B.bw,d,4,6))
 p.push(B.oJ)
-p.push(B.a5t)
+p.push(B.a5s)
 p.push(B.cM)
 p.push(new A.G8("You",s,d))
 p.push(new A.G8(q,r,d))
 p.push(B.c_)
-if(!s)p.push(A.a98(B.te,B.a7M,B.a5n,new A.aC1(c,a,a0),d))
+if(!s)p.push(A.a98(B.te,B.a7M,B.a5m,new A.aC1(c,a,a0),d))
 B.c.N(j,p)}else{p=A.b([A.aa("Both of you confirmed the swap.",d,d,d,d,d,d,d,d),B.c0],o)
 i=a0.f.m(0,a1)
 if(!i){i=A.b([A.aa("Rate "+q,d,d,d,d,d,B.ey,d,d),new A.EG(e.d,new A.aC2(e),d,d),A.fC(d,B.au,!1,d,!0,B.D,d,A.h4(),e.e,d,d,d,d,d,2,B.Ok,B.Z,!0,d,d,!0,d,!1,d,B.aX,d,d,d,B.a8x,d,d,d,d,d,1,d,d,!1,"\u2022",d,d,d,d,d,!1,d,d,!1,d,!0,d,B.bi,d,d,d,d,d,d,d,d,d,d,d,d,!0,B.a4,d,B.bl,d,d,d,d)],o)
 h=e.r
 if(h!=null)i.push(A.aa(h,d,d,d,d,d,A.dC(d,d,A.K(a4).ax.fy,d,d,d,d,d,d,d,d,d,d,d,d,d,d,!0,d,d,d,d,d,d,d,d),d,d))
 i.push(B.c_)
-i.push(A.qg(B.a57,B.a8M,e.d===0?d:e.ganA()))
-B.c.N(p,i)}else p.push(B.a5o)
+i.push(A.qg(B.a56,B.a8M,e.d===0?d:e.ganA()))
+B.c.N(p,i)}else p.push(B.a5n)
 B.c.N(j,p)}if(!b)B.c.N(j,A.b([B.a_w,new A.oF(a3,!0,!1,d)],o))
 k.push(new A.dE(new A.a2(0,1/0,0,l.a.b*0.4),A.aGG(A.c6(j,B.ap,B.B,B.M),B.Lk),d))}return A.de(d,A.c6(k,B.G,B.B,B.aF),B.bC,d,d,new A.bC(B.qH,d,d,m,B.hd,d,B.X),d,d,B.a8O,B.Ll,d,d,d,d)}}
 A.aBX.prototype={
@@ -85627,7 +85627,7 @@ return},
 bc(){this.apF()
 this.Qn()}}
 A.S1.prototype={
-F(a){return new A.a_F(B.M_,null)}}
+F(a){return new A.a_F(B.M1,null)}}
 A.a_F.prototype={
 aF(a){var s=new A.QY(null,A.a5())
 s.aE()
@@ -106763,8 +106763,8 @@ B.a3=new A.a3(0,0,0,0)
 B.d4=new A.a3(16,16,16,16)
 B.dJ=new A.ms(2,"center")
 B.a7L=new A.a6("closedBar",t.O)
-B.a5z=new A.b6("This bounty is closed. The poster found what they were after.",null,null,B.dJ,null,null,null,null,null,B.a7L)
-B.Wb=new A.aL(B.d4,B.a5z,null)
+B.a5x=new A.b6("This bounty is closed. The poster found what they were after.",null,null,B.dJ,null,null,null,null,null,B.a7L)
+B.Wb=new A.aL(B.d4,B.a5x,null)
 B.XR=new A.DS(!1,!0,B.a3,!1,B.Wb,null)
 B.Kt=new A.eK(B.GJ,B.bD,B.XR,null)
 B.rb=new A.MU(1,"foreground")
@@ -106808,8 +106808,8 @@ B.mp=new A.Ng(0,"down")
 B.Z=new A.Ng(1,"start")
 B.KL=new A.Ni(null)
 B.KM=new A.AA(null,null,null,null,null,null,null,null,null)
-B.a58=new A.b6("None",null,null,null,null,null,null,null,null,null)
-B.KN=new A.fr(null,B.a58,B.cR,null,t.k9)
+B.a57=new A.b6("None",null,null,null,null,null,null,null,null,null)
+B.KN=new A.fr(null,B.a57,B.cR,null,t.k9)
 B.KO=new A.AC(null,null,null,null)
 B.J=new A.b_(0)
 B.aS=new A.b_(1e5)
@@ -106946,22 +106946,22 @@ B.LV=new A.q9(null)
 B.LW=new A.v5(null,null)
 B.MI=new A.aY(57685,"MaterialIcons",!1)
 B.LX=new A.he(B.MI,"Say howdy, or make an offer.",null)
-B.t4=new A.aY(57912,"MaterialIcons",!1)
-B.LY=new A.he(B.t4,"Bounty not found.",null)
-B.Ng=new A.aY(61734,"MaterialIcons",!1)
-B.LZ=new A.he(B.Ng,"Nothing in this tab right now.",null)
-B.N7=new A.aY(58728,"MaterialIcons",!1)
-B.M_=new A.he(B.N7,"No bounties match. Try a different search, widen your radius, or post your own ISO.",null)
-B.tc=new A.aY(61616,"MaterialIcons",!1)
-B.M0=new A.he(B.tc,"No conversations yet. Open a bounty and start talking trade.",null)
-B.M1=new A.he(B.t4,"Conversation not found.",null)
 B.ta=new A.aY(61080,"MaterialIcons",!0)
-B.M2=new A.he(B.ta,"You have not posted a bounty yet.",null)
+B.LY=new A.he(B.ta,"Sign in to see your Wanted list.",null)
+B.t4=new A.aY(57912,"MaterialIcons",!1)
+B.LZ=new A.he(B.t4,"Bounty not found.",null)
+B.Ng=new A.aY(61734,"MaterialIcons",!1)
+B.M_=new A.he(B.Ng,"Nothing in this tab right now.",null)
+B.M0=new A.he(B.ta,"Nothing wanted yet.",null)
+B.N7=new A.aY(58728,"MaterialIcons",!1)
+B.M1=new A.he(B.N7,"No bounties match. Try a different search, widen your radius, or post your own bounty.",null)
+B.tc=new A.aY(61616,"MaterialIcons",!1)
+B.M2=new A.he(B.tc,"No conversations yet. Open a bounty and start talking trade.",null)
+B.M3=new A.he(B.t4,"Conversation not found.",null)
 B.N0=new A.aY(58518,"MaterialIcons",!1)
-B.M3=new A.he(B.N0,"Profile not found.",null)
+B.M4=new A.he(B.N0,"Profile not found.",null)
 B.tb=new A.aY(61112,"MaterialIcons",!1)
-B.M4=new A.he(B.tb,"Sign in to set up your camp: a username, a photo and the items you will trade.",null)
-B.M5=new A.he(B.ta,"Sign in to see the bounties you have posted.",null)
+B.M5=new A.he(B.tb,"Sign in to set up your camp: a username, a photo and the items you will trade.",null)
 B.M6=new A.he(B.tc,"Sign in to see your conversations.",null)
 B.M7=new A.AK(0,"noOpinion")
 B.M8=new A.AK(1,"enabled")
@@ -107619,8 +107619,8 @@ B.JV=new A.q(0.058823529411764705,0,0,0,B.f)
 B.Hb=new A.bl(0,B.V,B.JV,B.dF,1)
 B.Sw=s([B.H0,B.Hb],t.V)
 B.Sz=s(["pointerdown","pointermove","pointerleave","pointerup","pointercancel","touchstart","touchend","touchmove","touchcancel","mousedown","mousemove","mouseleave","mouseup","wheel"],t.s)
-B.a5E=new A.b6("No open bounties.",null,null,null,null,null,null,null,null,null)
-B.zq=new A.aL(B.d4,B.a5E,null)
+B.a5D=new A.b6("No open bounties.",null,null,null,null,null,null,null,null,null)
+B.zq=new A.aL(B.d4,B.a5D,null)
 B.SA=s([B.zq],t.p)
 B.SC=s(["Is this still wanted?","I have one. Can I send photos?","What condition are you after?","Would you consider a trade?","Where would you like to meet?"],t.s)
 B.JO=new A.q(1,0.7607843137254902,0.36470588235294116,0.1803921568627451,B.f)
@@ -108689,18 +108689,18 @@ B.UL=new A.r4(3,"transform")
 B.UM=new A.r4(4,"opacity")
 B.UR=new A.r7(null,null,null,null,null,null,null,null,null,null,null,null)
 B.zc=new A.ag1(0,"alwaysShow")
-B.Nd=new A.aY(59004,"MaterialIcons",!1)
-B.Np=new A.bQ(B.Nd,null,null,null,null)
-B.US=new A.nY(B.Np,"Board",null,null)
+B.aan=new A.YG(null)
+B.a8i=new A.a6("navPost",t.O)
+B.US=new A.nY(B.aan,"Post","Post a bounty",B.a8i)
 B.ME=new A.aY(57544,"MaterialIcons",!1)
 B.NC=new A.bQ(B.ME,null,null,null,null)
 B.UT=new A.nY(B.NC,"Profile",null,null)
-B.aan=new A.YG(null)
-B.a8i=new A.a6("navPost",t.O)
-B.UU=new A.nY(B.aan,"Post","Post an ISO",B.a8i)
 B.MD=new A.aY(57509,"MaterialIcons",!0)
 B.Nn=new A.bQ(B.MD,null,null,null,null)
-B.UV=new A.nY(B.Nn,"My Bounties",null,null)
+B.UU=new A.nY(B.Nn,"Wanted",null,null)
+B.Nd=new A.aY(59004,"MaterialIcons",!1)
+B.Np=new A.bQ(B.Nd,null,null,null,null)
+B.UV=new A.nY(B.Np,"Bounties",null,null)
 B.UW=new A.Cu(null,null,null,null,null,null,null,null,null,null)
 B.ff=new A.Pv(0,"traditional")
 B.jP=new A.Pv(1,"directional")
@@ -108783,20 +108783,20 @@ B.Wa=new A.PS(1,"rootOverlay")
 B.oU=new A.l(!0,null,null,null,null,null,14,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.a5K=new A.b6("Firm: they will accept or decline, not counter.",null,B.oU,null,null,null,null,null,null,null)
 B.Wc=new A.aL(B.mw,B.a5K,null)
-B.a5s=new A.b6("Add items in My Camp to offer them in trade.",null,null,null,null,null,null,null,null,null)
-B.Wd=new A.aL(B.eY,B.a5s,null)
+B.a5r=new A.b6("Add items in My Camp to offer them in trade.",null,null,null,null,null,null,null,null,null)
+B.Wd=new A.aL(B.eY,B.a5r,null)
 B.a5J=new A.b6("No replies yet. Be the first to answer the call.",null,null,null,null,null,null,null,null,null)
 B.We=new A.aL(B.d4,B.a5J,null)
 B.a28=new A.l(!0,B.ck,null,null,null,null,13,B.ar,null,1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.a56=new A.b6("NEW",null,B.a28,null,null,null,null,null,null,null)
-B.Wf=new A.aL(B.rm,B.a56,null)
+B.a55=new A.b6("NEW",null,B.a28,null,null,null,null,null,null,null)
+B.Wf=new A.aL(B.rm,B.a55,null)
 B.a5I=new A.b6("No ratings yet. Ratings only open after both sides confirm a completed trade.",null,null,null,null,null,null,null,null,null)
 B.Wg=new A.aL(B.d4,B.a5I,null)
-B.a5G=new A.b6("Turn on Local only to apply a radius.",null,B.oU,null,null,null,null,null,null,null)
-B.Wh=new A.aL(B.mw,B.a5G,null)
+B.a5F=new A.b6("Turn on Local only to apply a radius.",null,B.oU,null,null,null,null,null,null,null)
+B.Wh=new A.aL(B.mw,B.a5F,null)
 B.Lz=new A.a3(16,8,16,8)
-B.a5c=new A.b6("No offers yet. Folks can answer here or in the Saloon.",null,null,null,null,null,null,null,null,null)
-B.Wi=new A.aL(B.Lz,B.a5c,null)
+B.a5b=new A.b6("No offers yet. Folks can answer here or in the Saloon.",null,null,null,null,null,null,null,null,null)
+B.Wi=new A.aL(B.Lz,B.a5b,null)
 B.Wj=new A.CJ(null)
 B.Wk=new A.CK(B.yV)
 B.cK=new A.PY(0,"fill")
@@ -109191,8 +109191,8 @@ B.a_G=new A.kR(3,"hide")
 B.ab2=new A.kR(4,"remove")
 B.a_H=new A.kR(5,"timeout")
 B.a_I=new A.wD(null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.a50=new A.b6("Bounty posted to the board!",null,null,null,null,null,null,null,null,null)
-B.a_J=new A.rY(B.a50,null,null,null,null,null,null,null,null,null,null,null,null,B.ms,!1,null,null,null,B.D,null)
+B.a5y=new A.b6("Bounty posted!",null,null,null,null,null,null,null,null,null)
+B.a_J=new A.rY(B.a5y,null,null,null,null,null,null,null,null,null,null,null,null,B.ms,!1,null,null,null,B.D,null)
 B.oM=new A.Ez(0,"permissive")
 B.a_K=new A.Ez(1,"normal")
 B.a_L=new A.Ez(2,"forced")
@@ -109588,47 +109588,47 @@ B.a3v=new A.l(!0,B.a9,null,".AppleSystemUIFont",null,null,null,null,null,null,nu
 B.a3R=new A.l(!0,B.l,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,B.j,null,null,null,"blackRedwoodCity labelMedium",null,null,null,null)
 B.a0M=new A.l(!0,B.l,null,".AppleSystemUIFont",null,null,null,null,null,null,null,null,null,null,null,null,null,B.j,null,null,null,"blackRedwoodCity labelSmall",null,null,null,null)
 B.a5_=new A.e7(B.a2E,B.a1v,B.a2F,B.a39,B.a1a,B.a1j,B.a1P,B.a33,B.a21,B.a3y,B.a0F,B.a0X,B.a3v,B.a3R,B.a0M)
-B.a51=new A.b6("Accept",null,null,null,null,null,null,null,null,null)
-B.a52=new A.b6("Trade-ready only",null,null,null,null,null,null,null,null,null)
-B.a53=new A.b6("Send",null,null,null,null,null,null,null,null,null)
-B.a54=new A.b6("Save",null,null,null,null,null,null,null,null,null)
-B.a55=new A.b6("Counter",null,null,null,null,null,null,null,null,null)
-B.a57=new A.b6("Submit rating",null,null,null,null,null,null,null,null,null)
+B.a50=new A.b6("Accept",null,null,null,null,null,null,null,null,null)
+B.a51=new A.b6("Trade-ready only",null,null,null,null,null,null,null,null,null)
+B.a52=new A.b6("Send",null,null,null,null,null,null,null,null,null)
+B.a53=new A.b6("Save",null,null,null,null,null,null,null,null,null)
+B.a54=new A.b6("Counter",null,null,null,null,null,null,null,null,null)
+B.a56=new A.b6("Submit rating",null,null,null,null,null,null,null,null,null)
 B.EV=new A.b6("THE SALOON",null,null,null,null,null,null,null,null,null)
-B.a59=new A.b6("Add a sample photo",null,null,null,null,null,null,null,null,null)
-B.a5a=new A.b6("Local only",null,null,null,null,null,null,null,null,null)
-B.a5b=new A.b6("Terms set by the poster",null,B.ey,null,null,null,null,null,null,null)
-B.a5d=new A.b6("Firm bounty: accept or decline.",null,B.kI,null,null,null,null,null,null,null)
-B.a5e=new A.b6("Save item",null,null,null,null,null,null,null,null,null)
-B.a5f=new A.b6("Hide every bounty past your radius. No stretching the limit.",null,null,null,null,null,null,null,null,null)
-B.a5g=new A.b6("Add to inventory",null,null,null,null,null,null,null,null,null)
-B.a5h=new A.b6("Demo account: dusty@example.com / trail-ready\nThat signs you in as the seeded camp (inventory and chats).",null,B.oW,null,null,null,null,null,null,null)
-B.a5i=new A.b6("Not now",null,null,null,null,null,null,null,null,null)
-B.a5j=new A.b6("Withdraw",null,null,null,null,null,null,null,null,null)
-B.a5k=new A.b6("Sample draft (not AI)",null,null,null,null,null,null,null,null,null)
-B.a5l=new A.b6("In the demo this sets a stand-in photo. A live project uploads the picture to private storage.",null,B.oW,B.dJ,null,null,null,null,null,null)
-B.a5m=new A.b6("Mark found",null,null,null,null,null,null,null,null,null)
-B.a5n=new A.b6("Trade complete",null,null,null,null,null,null,null,null,null)
-B.a5o=new A.b6("Thanks, your rating is in.",null,null,null,null,null,null,null,null,null)
-B.a5p=new A.b6("Post an ISO",null,null,null,null,null,null,null,null,null)
-B.a5q=new A.b6("Remove photo",null,null,null,null,null,null,null,null,null)
-B.a5r=new A.b6("ADD TO INVENTORY",null,null,null,null,null,null,null,null,null)
-B.a5t=new A.b6("2. Both confirm when the swap is done",null,B.ey,null,null,null,null,null,null,null)
-B.a5u=new A.b6("Open bounties only",null,null,null,null,null,null,null,null,null)
-B.a5v=new A.b6("POST AN ISO",null,null,null,null,null,null,null,null,null)
-B.a5w=new A.b6("Make offer",null,null,null,null,null,null,null,null,null)
-B.a5x=new A.b6("1. Meet somewhere public",null,B.ey,null,null,null,null,null,null,null)
-B.a5y=new A.b6("Nothing in inventory yet. Add items in My Camp to trade them.",null,null,null,null,null,null,null,null,null)
-B.a5A=new A.b6("MY CAMP",null,null,null,null,null,null,null,null,null)
-B.a5B=new A.b6("Reopen",null,null,null,null,null,null,null,null,null)
-B.a5C=new A.b6("Use selected",null,null,null,null,null,null,null,null,null)
-B.a5D=new A.b6("Reset",null,null,null,null,null,null,null,null,null)
-B.a5F=new A.b6("I will only accept or decline. No counters.",null,null,null,null,null,null,null,null,null)
+B.a58=new A.b6("Add a sample photo",null,null,null,null,null,null,null,null,null)
+B.a59=new A.b6("Local only",null,null,null,null,null,null,null,null,null)
+B.a5a=new A.b6("Terms set by the poster",null,B.ey,null,null,null,null,null,null,null)
+B.a5c=new A.b6("Firm bounty: accept or decline.",null,B.kI,null,null,null,null,null,null,null)
+B.a5d=new A.b6("Save item",null,null,null,null,null,null,null,null,null)
+B.a5e=new A.b6("Hide every bounty past your radius. No stretching the limit.",null,null,null,null,null,null,null,null,null)
+B.a5f=new A.b6("Add to inventory",null,null,null,null,null,null,null,null,null)
+B.a5g=new A.b6("Demo account: dusty@example.com / trail-ready\nThat signs you in as the seeded camp (inventory and chats).",null,B.oW,null,null,null,null,null,null,null)
+B.a5h=new A.b6("Not now",null,null,null,null,null,null,null,null,null)
+B.a5i=new A.b6("Withdraw",null,null,null,null,null,null,null,null,null)
+B.a5j=new A.b6("Sample draft (not AI)",null,null,null,null,null,null,null,null,null)
+B.a5k=new A.b6("In the demo this sets a stand-in photo. A live project uploads the picture to private storage.",null,B.oW,B.dJ,null,null,null,null,null,null)
+B.a5l=new A.b6("Mark found",null,null,null,null,null,null,null,null,null)
+B.a5m=new A.b6("Trade complete",null,null,null,null,null,null,null,null,null)
+B.a5n=new A.b6("Thanks, your rating is in.",null,null,null,null,null,null,null,null,null)
+B.a5o=new A.b6("POST A BOUNTY",null,null,null,null,null,null,null,null,null)
+B.a5p=new A.b6("Remove photo",null,null,null,null,null,null,null,null,null)
+B.a5q=new A.b6("ADD TO INVENTORY",null,null,null,null,null,null,null,null,null)
+B.a5s=new A.b6("2. Both confirm when the swap is done",null,B.ey,null,null,null,null,null,null,null)
+B.a5t=new A.b6("Open bounties only",null,null,null,null,null,null,null,null,null)
+B.a5u=new A.b6("Make offer",null,null,null,null,null,null,null,null,null)
+B.a5v=new A.b6("1. Meet somewhere public",null,B.ey,null,null,null,null,null,null,null)
+B.a5w=new A.b6("Nothing in inventory yet. Add items in My Camp to trade them.",null,null,null,null,null,null,null,null,null)
+B.a5z=new A.b6("MY CAMP",null,null,null,null,null,null,null,null,null)
+B.a5A=new A.b6("Reopen",null,null,null,null,null,null,null,null,null)
+B.a5B=new A.b6("Use selected",null,null,null,null,null,null,null,null,null)
+B.a5C=new A.b6("Reset",null,null,null,null,null,null,null,null,null)
+B.a5E=new A.b6("I will only accept or decline. No counters.",null,null,null,null,null,null,null,null,null)
+B.a5G=new A.b6("Post a bounty",null,null,null,null,null,null,null,null,null)
 B.kJ=new A.b6("Sign in",null,null,null,null,null,null,null,null,null)
 B.a1S=new A.l(!0,null,null,null,null,null,null,null,B.rU,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.a5H=new A.b6("Photos: coming soon (needs storage backend, see docs/ROADMAP.md).",null,B.a1S,null,null,null,null,null,null,null)
+B.EW=new A.b6("WANTED",null,null,null,null,null,null,null,null,null)
 B.a5L=new A.b6("Firm",null,null,null,null,null,null,null,null,null)
-B.EW=new A.b6("MY BOUNTIES",null,null,null,null,null,null,null,null,null)
 B.a5M=new A.b6("BOUNTY.ISO",null,null,null,null,null,null,null,null,null)
 B.a5N=new A.b6("Items from your inventory",null,null,null,null,null,null,null,null,null)
 B.a5O=new A.b6("Dismiss",null,null,null,null,null,null,null,null,null)
